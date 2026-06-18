@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Treatment page patient journey flow</title>
+  <desc id="desc">Patient journey from search to treatment page, understanding, trust, call, WhatsApp, appointment request, follow-up, and review request.</desc>
+  <rect width="960" height="520" rx="38" fill="#f6f9f2"/>
+  <g fill="#fff" stroke="#dbe5d4" stroke-width="3">
+    <rect x="62" y="204" width="126" height="112" rx="24"/>
+    <rect x="228" y="204" width="126" height="112" rx="24"/>
+    <rect x="394" y="204" width="126" height="112" rx="24"/>
+    <rect x="560" y="204" width="126" height="112" rx="24"/>
+    <rect x="726" y="204" width="172" height="112" rx="24"/>
+  </g>
+  <g stroke="#93cf7a" stroke-width="9" stroke-linecap="round">
+    <path d="M188 260h40"/>
+    <path d="M354 260h40"/>
+    <path d="M520 260h40"/>
+    <path d="M686 260h40"/>
+  </g>
+  <g fill="#a8e77f">
+    <circle cx="125" cy="234" r="19"/>
+    <circle cx="291" cy="234" r="19"/>
+    <circle cx="457" cy="234" r="19"/>
+    <circle cx="623" cy="234" r="19"/>
+    <circle cx="812" cy="234" r="19"/>
+  </g>
+  <g fill="#06352b" font-family="Arial, sans-serif" text-anchor="middle" font-weight="700">
+    <text x="125" y="278" font-size="17">Search</text>
+    <text x="291" y="278" font-size="17">Understand</text>
+    <text x="457" y="278" font-size="17">Trust</text>
+    <text x="623" y="278" font-size="17">Act</text>
+    <text x="812" y="278" font-size="17">Follow-up</text>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Doctor website feature matrix</title>
+  <desc id="desc">Feature matrix comparing must-have, useful growth, and advanced features for a doctor website.</desc>
+  <rect width="960" height="600" rx="40" fill="#f6f9f2"/>
+  <g fill="#ffffff" stroke="#dbe5d4" stroke-width="3">
+    <rect x="74" y="82" width="250" height="430" rx="28"/>
+    <rect x="356" y="82" width="250" height="430" rx="28"/>
+    <rect x="638" y="82" width="250" height="430" rx="28"/>
+  </g>
+  <g fill="#06352b" font-family="Arial, sans-serif" font-weight="700" font-size="25">
+    <text x="112" y="142">Must-have</text>
+    <text x="394" y="142">Growth</text>
+    <text x="676" y="142">Advanced</text>
+  </g>
+  <g fill="#a8e77f">
+    <circle cx="116" cy="198" r="16"/>
+    <circle cx="116" cy="250" r="16"/>
+    <circle cx="116" cy="302" r="16"/>
+    <circle cx="116" cy="354" r="16"/>
+    <circle cx="398" cy="198" r="16"/>
+    <circle cx="398" cy="250" r="16"/>
+    <circle cx="398" cy="302" r="16"/>
+    <circle cx="398" cy="354" r="16"/>
+    <circle cx="680" cy="198" r="16"/>
+    <circle cx="680" cy="250" r="16"/>
+    <circle cx="680" cy="302" r="16"/>
+    <circle cx="680" cy="354" r="16"/>
+  </g>
+  <g fill="#06352b" font-family="Arial, sans-serif" font-size="19" font-weight="700">
+    <text x="146" y="204">Profile + services</text>
+    <text x="146" y="256">Call + WhatsApp</text>
+    <text x="146" y="308">Map + contact</text>
+    <text x="146" y="360">Basic SEO</text>
+    <text x="428" y="204">Appointment form</text>
+    <text x="428" y="256">Reminders</text>
+    <text x="428" y="308">Review flow</text>
+    <text x="428" y="360">Lead tracking</text>
+    <text x="710" y="204">Dashboard</text>
+    <text x="710" y="256">Staff login</text>
+    <text x="710" y="308">API workflows</text>
+    <text x="710" y="360">Clinic software</text>
+  </g>
+  <rect x="104" y="432" width="190" height="38" rx="19" fill="#e8f7df"/>
+  <rect x="386" y="432" width="190" height="38" rx="19" fill="#e8f7df"/>
+  <rect x="668" y="432" width="190" height="38" rx="19" fill="#fff3e9" stroke="#eadbce" stroke-width="2"/>
+</svg>

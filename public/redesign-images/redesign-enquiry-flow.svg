@@ -1,0 +1,26 @@
+<svg width="960" height="640" viewBox="0 0 960 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="640" rx="48" fill="#F5F8F1"/>
+  <path d="M130 318H830" stroke="#C7DEBD" stroke-width="10" stroke-linecap="round"/>
+  <g font-family="Arial, sans-serif">
+    <rect x="88" y="226" width="150" height="184" rx="30" fill="#FFFFFF" stroke="#DBE5D4" stroke-width="4"/>
+    <circle cx="163" cy="284" r="28" fill="#E5F5DA"/><text x="163" y="292" text-anchor="middle" font-size="26" font-weight="700" fill="#2F7D23">1</text>
+    <text x="163" y="340" text-anchor="middle" font-size="18" font-weight="700" fill="#06281F">Service page</text>
+    <text x="163" y="366" text-anchor="middle" font-size="14" fill="#5F615F">Patient understands</text>
+    <rect x="254" y="226" width="150" height="184" rx="30" fill="#FFFFFF" stroke="#DBE5D4" stroke-width="4"/>
+    <circle cx="329" cy="284" r="28" fill="#E5F5DA"/><text x="329" y="292" text-anchor="middle" font-size="26" font-weight="700" fill="#2F7D23">2</text>
+    <text x="329" y="340" text-anchor="middle" font-size="18" font-weight="700" fill="#06281F">Call or WhatsApp</text>
+    <text x="329" y="366" text-anchor="middle" font-size="14" fill="#5F615F">Easy mobile action</text>
+    <rect x="420" y="226" width="150" height="184" rx="30" fill="#FFFFFF" stroke="#DBE5D4" stroke-width="4"/>
+    <circle cx="495" cy="284" r="28" fill="#E5F5DA"/><text x="495" y="292" text-anchor="middle" font-size="26" font-weight="700" fill="#2F7D23">3</text>
+    <text x="495" y="340" text-anchor="middle" font-size="18" font-weight="700" fill="#06281F">Form request</text>
+    <text x="495" y="366" text-anchor="middle" font-size="14" fill="#5F615F">Short and tested</text>
+    <rect x="586" y="226" width="150" height="184" rx="30" fill="#FFFFFF" stroke="#DBE5D4" stroke-width="4"/>
+    <circle cx="661" cy="284" r="28" fill="#E5F5DA"/><text x="661" y="292" text-anchor="middle" font-size="26" font-weight="700" fill="#2F7D23">4</text>
+    <text x="661" y="340" text-anchor="middle" font-size="18" font-weight="700" fill="#06281F">Follow-up</text>
+    <text x="661" y="366" text-anchor="middle" font-size="14" fill="#5F615F">Email or reminder</text>
+    <rect x="752" y="226" width="150" height="184" rx="30" fill="#FFFFFF" stroke="#DBE5D4" stroke-width="4"/>
+    <circle cx="827" cy="284" r="28" fill="#E5F5DA"/><text x="827" y="292" text-anchor="middle" font-size="26" font-weight="700" fill="#2F7D23">5</text>
+    <text x="827" y="340" text-anchor="middle" font-size="18" font-weight="700" fill="#06281F">Review path</text>
+    <text x="827" y="366" text-anchor="middle" font-size="14" fill="#5F615F">Genuine requests</text>
+  </g>
+</svg>

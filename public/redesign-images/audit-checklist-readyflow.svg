@@ -1,0 +1,16 @@
+<svg width="960" height="640" viewBox="0 0 960 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="640" rx="48" fill="#F5F8F1"/>
+  <rect x="180" y="82" width="600" height="476" rx="42" fill="#FFFFFF" stroke="#DBE5D4" stroke-width="4"/>
+  <rect x="228" y="128" width="178" height="22" rx="11" fill="#06281F"/>
+  <rect x="228" y="176" width="428" height="14" rx="7" fill="#C9D8C1"/>
+  <g font-family="Arial, sans-serif" font-size="18" fill="#06281F" font-weight="700">
+    <circle cx="250" cy="246" r="18" fill="#A8E77F"/><path d="M242 245L249 252L260 236" stroke="#06281F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="288" y="253">Homepage clarity</text>
+    <circle cx="250" cy="306" r="18" fill="#A8E77F"/><path d="M242 305L249 312L260 296" stroke="#06281F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="288" y="313">Service pages and doctor trust</text>
+    <circle cx="250" cy="366" r="18" fill="#A8E77F"/><path d="M242 365L249 372L260 356" stroke="#06281F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="288" y="373">Mobile actions and forms</text>
+    <circle cx="250" cy="426" r="18" fill="#A8E77F"/><path d="M242 425L249 432L260 416" stroke="#06281F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="288" y="433">SEO basics, URLs, and links</text>
+    <circle cx="250" cy="486" r="18" fill="#A8E77F"/><path d="M242 485L249 492L260 476" stroke="#06281F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="288" y="493">Maps, GBP, speed, and tracking</text>
+  </g>
+  <rect x="612" y="230" width="110" height="190" rx="28" fill="#E5F5DA"/>
+  <circle cx="667" cy="300" r="28" fill="#A8E77F"/>
+  <path d="M655 299L664 308L681 286" stroke="#06281F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

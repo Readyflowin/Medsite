@@ -1,0 +1,22 @@
+<svg width="960" height="640" viewBox="0 0 960 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="640" rx="48" fill="#F6F9F2"/>
+  <path d="M126 166C242 98 333 122 431 195C534 273 634 235 826 142V498C662 579 551 545 435 468C318 390 223 399 126 470V166Z" fill="#E5F5DA"/>
+  <path d="M126 236C263 163 339 171 447 248C551 322 655 292 826 216" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+  <path d="M126 358C257 299 351 302 467 374C574 441 670 426 826 346" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+  <path d="M305 116V500" stroke="#C8DCC0" stroke-width="8" stroke-linecap="round"/>
+  <path d="M628 142V526" stroke="#C8DCC0" stroke-width="8" stroke-linecap="round"/>
+  <rect x="566" y="132" width="250" height="154" rx="30" fill="#FFFFFF" stroke="#DBE5D4" stroke-width="4"/>
+  <rect x="606" y="174" width="88" height="16" rx="8" fill="#06281F"/>
+  <rect x="606" y="208" width="144" height="12" rx="6" fill="#C9D8C1"/>
+  <rect x="606" y="234" width="106" height="12" rx="6" fill="#DCE8D5"/>
+  <circle cx="750" cy="209" r="34" fill="#A8E77F"/>
+  <path d="M750 185C737 185 727 195 727 208C727 225 750 246 750 246C750 246 773 225 773 208C773 195 763 185 750 185ZM750 218C744 218 739 213 739 207C739 201 744 196 750 196C756 196 761 201 761 207C761 213 756 218 750 218Z" fill="#06281F"/>
+  <rect x="174" y="410" width="286" height="124" rx="30" fill="#FFFFFF" stroke="#DBE5D4" stroke-width="4"/>
+  <circle cx="230" cy="472" r="26" fill="#E5F5DA"/>
+  <path d="M220 471L228 479L242 459" stroke="#2F7D23" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="278" y="446" width="118" height="14" rx="7" fill="#06281F"/>
+  <rect x="278" y="478" width="138" height="12" rx="6" fill="#C9D8C1"/>
+  <rect x="278" y="504" width="98" height="12" rx="6" fill="#DCE8D5"/>
+  <circle cx="418" cy="284" r="44" fill="#06281F"/>
+  <path d="M418 250C399 250 384 265 384 284C384 309 418 340 418 340C418 340 452 309 452 284C452 265 437 250 418 250ZM418 299C410 299 403 292 403 284C403 276 410 269 418 269C426 269 433 276 433 284C433 292 426 299 418 299Z" fill="#A8E77F"/>
+</svg>

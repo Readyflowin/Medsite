@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Service page versus doorway page comparison</title>
+  <desc id="desc">Comparison of a helpful clinic service page with detailed patient information versus a thin doorway page created only for keywords.</desc>
+  <rect width="960" height="600" rx="40" fill="#f6f9f2"/>
+  <rect x="74" y="82" width="380" height="430" rx="30" fill="#fff" stroke="#dbe5d4" stroke-width="3"/>
+  <rect x="506" y="82" width="380" height="430" rx="30" fill="#fff9f3" stroke="#ead2c1" stroke-width="3"/>
+  <rect x="122" y="128" width="238" height="38" rx="12" fill="#06352b"/>
+  <rect x="554" y="128" width="238" height="38" rx="12" fill="#8d3518"/>
+  <g fill="#f4faf0" stroke="#dbe5d4" stroke-width="3">
+    <rect x="122" y="214" width="276" height="42" rx="15"/>
+    <rect x="122" y="278" width="276" height="42" rx="15"/>
+    <rect x="122" y="342" width="276" height="42" rx="15"/>
+    <rect x="122" y="406" width="132" height="44" rx="22"/>
+  </g>
+  <g fill="#fff" stroke="#ead2c1" stroke-width="3">
+    <rect x="554" y="214" width="276" height="42" rx="15"/>
+    <rect x="554" y="278" width="276" height="42" rx="15"/>
+    <rect x="554" y="342" width="276" height="42" rx="15"/>
+  </g>
+  <g fill="#06352b" font-family="Arial, sans-serif" font-size="19" font-weight="700">
+    <text x="122" y="195">Helpful service page</text>
+    <text x="154" y="242">Real service detail</text>
+    <text x="154" y="306">Patient questions</text>
+    <text x="154" y="370">Trust + local info</text>
+    <text x="574" y="195" fill="#8d3518">Thin doorway page</text>
+    <text x="586" y="242" fill="#8d3518">City keyword swap</text>
+    <text x="586" y="306" fill="#8d3518">Copied filler</text>
+    <text x="586" y="370" fill="#8d3518">Same CTA only</text>
+  </g>
+</svg>

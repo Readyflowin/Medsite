@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="620" viewBox="0 0 880 620" role="img" aria-labelledby="title desc">
+  <title id="title">Doctor website content preparation checklist</title>
+  <desc id="desc">Checklist of content doctors should prepare before website build: photo, bio, qualifications, services, locations, timings, Google Maps, WhatsApp, and FAQs.</desc>
+  <rect width="880" height="620" rx="40" fill="#f6f9f2"/>
+  <rect x="134" y="72" width="612" height="476" rx="34" fill="#ffffff" stroke="#dbe5d4" stroke-width="3"/>
+  <rect x="184" y="116" width="512" height="58" rx="29" fill="#06352b"/>
+  <text x="440" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#a8e77f">Doctor website content checklist</text>
+  <g font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#06352b">
+    <text x="252" y="226">Photo and short bio</text>
+    <text x="252" y="276">Qualifications</text>
+    <text x="252" y="326">Consultation areas</text>
+    <text x="252" y="376">Location and timings</text>
+    <text x="252" y="426">WhatsApp, Maps, FAQs</text>
+  </g>
+  <g fill="#a8e77f">
+    <circle cx="214" cy="220" r="18"/>
+    <circle cx="214" cy="270" r="18"/>
+    <circle cx="214" cy="320" r="18"/>
+    <circle cx="214" cy="370" r="18"/>
+    <circle cx="214" cy="420" r="18"/>
+  </g>
+  <g stroke="#06352b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M204 220l7 7 15-18"/>
+    <path d="M204 270l7 7 15-18"/>
+    <path d="M204 320l7 7 15-18"/>
+    <path d="M204 370l7 7 15-18"/>
+    <path d="M204 420l7 7 15-18"/>
+  </g>
+  <rect x="574" y="220" width="82" height="202" rx="30" fill="#e8f7df"/>
+  <rect x="596" y="248" width="40" height="10" rx="5" fill="#2f7d23"/>
+  <circle cx="615" cy="318" r="24" fill="#fff"/>
+  <path d="M615 292c-18 0-32 14-32 32 0 26 32 52 32 52s32-26 32-52c0-18-14-32-32-32z" fill="#2f7d23"/>
+</svg>

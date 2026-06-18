@@ -1,0 +1,31 @@
+<svg width="960" height="640" viewBox="0 0 960 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="640" rx="48" fill="#F5F8F1"/>
+  <rect x="334" y="72" width="292" height="92" rx="30" fill="#07372C"/>
+  <text x="480" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#A8E77F">Audit first</text>
+  <text x="480" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#FFFFFF">What is actually broken?</text>
+  <path d="M480 164V224" stroke="#9CCF8D" stroke-width="8" stroke-linecap="round"/>
+  <path d="M186 224H774" stroke="#9CCF8D" stroke-width="8" stroke-linecap="round"/>
+  <path d="M186 224V272M333 224V272M480 224V272M627 224V272M774 224V272" stroke="#9CCF8D" stroke-width="8" stroke-linecap="round"/>
+  <g font-family="Arial, sans-serif">
+    <rect x="76" y="272" width="220" height="124" rx="26" fill="#FFFFFF" stroke="#DBE5D4" stroke-width="4"/>
+    <text x="186" y="312" text-anchor="middle" font-size="20" font-weight="700" fill="#06281F">Small refresh</text>
+    <text x="186" y="342" text-anchor="middle" font-size="15" fill="#5F615F">Mostly working site</text>
+    <text x="186" y="366" text-anchor="middle" font-size="15" fill="#5F615F">needs polish</text>
+    <rect x="223" y="418" width="220" height="124" rx="26" fill="#FFFFFF" stroke="#DBE5D4" stroke-width="4"/>
+    <text x="333" y="458" text-anchor="middle" font-size="20" font-weight="700" fill="#06281F">UX redesign</text>
+    <text x="333" y="488" text-anchor="middle" font-size="15" fill="#5F615F">Clarity, trust, mobile</text>
+    <text x="333" y="512" text-anchor="middle" font-size="15" fill="#5F615F">and navigation fixes</text>
+    <rect x="370" y="272" width="220" height="124" rx="26" fill="#FFFFFF" stroke="#DBE5D4" stroke-width="4"/>
+    <text x="480" y="312" text-anchor="middle" font-size="20" font-weight="700" fill="#06281F">SEO rebuild</text>
+    <text x="480" y="342" text-anchor="middle" font-size="15" fill="#5F615F">Messy URLs, thin pages</text>
+    <text x="480" y="366" text-anchor="middle" font-size="15" fill="#5F615F">or weak structure</text>
+    <rect x="517" y="418" width="220" height="124" rx="26" fill="#FFFFFF" stroke="#DBE5D4" stroke-width="4"/>
+    <text x="627" y="458" text-anchor="middle" font-size="20" font-weight="700" fill="#06281F">Appointment flow</text>
+    <text x="627" y="488" text-anchor="middle" font-size="15" fill="#5F615F">Forms, reminders</text>
+    <text x="627" y="512" text-anchor="middle" font-size="15" fill="#5F615F">and follow-ups</text>
+    <rect x="664" y="272" width="220" height="124" rx="26" fill="#FFFFFF" stroke="#DBE5D4" stroke-width="4"/>
+    <text x="774" y="312" text-anchor="middle" font-size="20" font-weight="700" fill="#06281F">Automation</text>
+    <text x="774" y="342" text-anchor="middle" font-size="15" fill="#5F615F">Staff, dashboard</text>
+    <text x="774" y="366" text-anchor="middle" font-size="15" fill="#5F615F">and status tracking</text>
+  </g>
+</svg>

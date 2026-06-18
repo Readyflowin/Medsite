@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="680" viewBox="0 0 960 680" role="img" aria-labelledby="title desc">
+  <title id="title">Clinic treatment page SEO planning illustration</title>
+  <desc id="desc">Clinic treatment pages connected to patient questions, local search, internal links, and appointment enquiry actions.</desc>
+  <rect width="960" height="680" rx="44" fill="#f6f9f2"/>
+  <rect x="88" y="76" width="784" height="528" rx="34" fill="#fff" stroke="#dbe5d4" stroke-width="3"/>
+  <rect x="88" y="76" width="784" height="66" rx="34" fill="#06352b"/>
+  <circle cx="134" cy="109" r="10" fill="#ff8a3d"/>
+  <circle cx="164" cy="109" r="10" fill="#f3c95d"/>
+  <circle cx="194" cy="109" r="10" fill="#75d47a"/>
+  <rect x="134" y="188" width="290" height="48" rx="14" fill="#06352b"/>
+  <rect x="134" y="262" width="250" height="14" rx="7" fill="#95aa9e"/>
+  <rect x="134" y="292" width="326" height="12" rx="6" fill="#dbe5d4"/>
+  <rect x="134" y="322" width="284" height="12" rx="6" fill="#dbe5d4"/>
+  <rect x="134" y="382" width="142" height="48" rx="24" fill="#a8e77f"/>
+  <rect x="292" y="382" width="126" height="48" rx="24" fill="#e7f5dd" stroke="#cfe3c6" stroke-width="3"/>
+  <g fill="#f4faf0" stroke="#dbe5d4" stroke-width="3">
+    <rect x="544" y="188" width="260" height="70" rx="20"/>
+    <rect x="544" y="286" width="260" height="70" rx="20"/>
+    <rect x="544" y="384" width="260" height="70" rx="20"/>
+    <rect x="544" y="482" width="260" height="70" rx="20"/>
+  </g>
+  <g fill="#a8e77f">
+    <circle cx="580" cy="223" r="18"/>
+    <circle cx="580" cy="321" r="18"/>
+    <circle cx="580" cy="419" r="18"/>
+    <circle cx="580" cy="517" r="18"/>
+  </g>
+  <g fill="#06352b" font-family="Arial, sans-serif" font-size="20" font-weight="700">
+    <text x="620" y="230">Service page</text>
+    <text x="620" y="328">Patient FAQs</text>
+    <text x="620" y="426">Local signals</text>
+    <text x="620" y="524">Appointment CTA</text>
+  </g>
+  <path d="M428 410c54 0 58-187 116-187" fill="none" stroke="#93cf7a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M428 410c54 0 58-89 116-89" fill="none" stroke="#93cf7a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M428 410c54 0 58 9 116 9" fill="none" stroke="#93cf7a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M428 410c54 0 58 107 116 107" fill="none" stroke="#93cf7a" stroke-width="10" stroke-linecap="round"/>
+</svg>

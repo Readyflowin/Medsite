@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Patient appointment journey flow</title>
+  <desc id="desc">Patient journey from Google Business Profile, Practo, or Instagram to doctor website, then call, WhatsApp, appointment request, confirmation, and review request.</desc>
+  <rect width="960" height="520" rx="38" fill="#f6f9f2"/>
+  <g fill="#ffffff" stroke="#dbe5d4" stroke-width="3">
+    <rect x="64" y="116" width="150" height="112" rx="24"/>
+    <rect x="64" y="292" width="150" height="112" rx="24"/>
+    <rect x="294" y="204" width="168" height="112" rx="24"/>
+    <rect x="552" y="116" width="150" height="112" rx="24"/>
+    <rect x="552" y="292" width="150" height="112" rx="24"/>
+    <rect x="770" y="204" width="136" height="112" rx="24"/>
+  </g>
+  <g stroke="#93cf7a" stroke-width="10" stroke-linecap="round" fill="none">
+    <path d="M214 172h58c30 0 28 88 58 88h-36"/>
+    <path d="M214 348h58c30 0 28-88 58-88h-36"/>
+    <path d="M462 260h72"/>
+    <path d="M702 172h36c28 0 26 88 56 88h-24"/>
+    <path d="M702 348h36c28 0 26-88 56-88h-24"/>
+  </g>
+  <g fill="#a8e77f">
+    <circle cx="139" cy="150" r="20"/>
+    <circle cx="139" cy="326" r="20"/>
+    <circle cx="378" cy="238" r="20"/>
+    <circle cx="627" cy="150" r="20"/>
+    <circle cx="627" cy="326" r="20"/>
+    <circle cx="838" cy="238" r="20"/>
+  </g>
+  <g fill="#06352b" font-family="Arial, sans-serif" text-anchor="middle" font-weight="700">
+    <text x="139" y="188" font-size="18">Google / Maps</text>
+    <text x="139" y="364" font-size="18">Practo / Social</text>
+    <text x="378" y="276" font-size="18">Doctor website</text>
+    <text x="627" y="188" font-size="18">Call / WhatsApp</text>
+    <text x="627" y="364" font-size="18">Request form</text>
+    <text x="838" y="276" font-size="18">Follow-up</text>
+  </g>
+</svg>
